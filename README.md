@@ -77,8 +77,8 @@ Endpoint para obtener todos los conductores.
 
 `GET /conductores`
 
-![ep1](img/07.1.Primer-endpoint-obligatorio.png)
-![ep2](img/07.2.Primer-endpoint-obligatorio.png)
+![ep1](img/07.1.primer-endpoint-obligatorio.png)
+![ep2](img/07.2.primer-endpoint-obligatorio.png)
 
 
 
@@ -95,8 +95,8 @@ Conductores menores a cierta edad sin automóvil.
 
 ## Probar conductores en navegador
 
-![get1](img/09.1.GET-conductores.png)
-![get2](img/09.2.GET-conductores.png)
+![get1](img/09.1.get-conductores.png)
+![get2](img/09.2.get-conductores.png)
 
 
 
