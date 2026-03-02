@@ -161,8 +161,6 @@ http://localhost:3000
 
 
 
-## Archivos 
-
 ## Archivos
 
 - `img/`: Carpeta donde guardé todas las capturas de pantalla del desarrollo y pruebas de la API para que se vean en este README.
